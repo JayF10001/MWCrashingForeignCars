@@ -1,0 +1,7 @@
+/.claude/
+/.vs/
+/docs/
+/[Dd]ebug/
+[Rr]elease/
+/build/
+*.vcxproj.user

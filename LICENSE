@@ -1,0 +1,21 @@
+MWCrashingForeignCars licensing notices
+
+The project-wide license is pending maintainer confirmation. The following
+notices document the licenses applicable to the respective upstream material.
+
+nfsu2-web damage code and scratch texture pack
+  MIT License. The upstream notice is in src/damage/LICENSE.nfsu2-web.
+  Upstream source: https://github.com/th0mk/nfsu2-web
+  Original vehicle damage implementation: Chrystian Farias (FRS).
+
+MinHook (including the bundled disassembly engine)
+  BSD 2-Clause and bundled notices in third_party/MinHook/LICENSE.txt.
+  Upstream source: https://github.com/TsudaKageyu/minhook
+
+NFSPluginSDK
+  BSD 3-Clause. See third_party/NFSPluginSDK/LICENSE.
+  Upstream source: https://github.com/berkayylmao/NFSPluginSDK
+
+EASTL, bundled with NFSPluginSDK
+  BSD 3-Clause. See third_party/NFSPluginSDK/NFSPluginSDK/Core/EASTL/LICENSE.
+  Upstream source: https://github.com/electronicarts/EASTL
